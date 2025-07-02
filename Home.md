@@ -4,5 +4,9 @@
 - [[Track|Track]]
 - [[AudioClip|AudioClip]]
 
-# Frontend UI
-- In progress...
+# Frontend
+- [UILO](https://github.com/hday200202/UILO/wiki) (UI)
+
+# Third-Party
+* [JUCE 8.0.8](https://docs.juce.com/master/index.html) (For Audio Engine)
+* [SFML 3.0.1](https://www.sfml-dev.org/documentation/3.0.1/) (For UILO)
