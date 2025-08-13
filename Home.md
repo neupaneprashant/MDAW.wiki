@@ -4,6 +4,7 @@
 - [[Track|Track]]
 - [[AudioClip|AudioClip]]
 - [[Effect|Effect]]
+- [[VSTs|VSTs]]
 
 # Frontend / Utils
 - [[Application|Application]]
