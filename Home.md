@@ -13,6 +13,9 @@
 - [[UIData|UIData]]
 - [UILO](https://github.com/hday200202/UILO/wiki) (UI)
 
+# Base MULOComponents
+- [[AppControls|AppControls]]
+
 # Third-Party
 * [JUCE 8.0.8](https://docs.juce.com/master/index.html) (For Audio Engine)
 * [SFML 3.0.1](https://www.sfml-dev.org/documentation/3.0.1/) (For UILO)
