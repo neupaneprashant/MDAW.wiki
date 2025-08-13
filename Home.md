@@ -3,6 +3,7 @@
 - [[Composition|Composition]]
 - [[Track|Track]]
 - [[AudioClip|AudioClip]]
+- [[Effect|Effect]]
 
 # Frontend / Utils
 - [[Application|Application]]
