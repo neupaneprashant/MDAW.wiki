@@ -21,6 +21,7 @@
 - [[Marketplace|Marketplace]]
 - [[Mixer|Mixer]]
 - [[PianoRoll|PianoRoll]]
+- [[Settings|Settings]]
 
 # Third-Party
 * [JUCE 8.0.8](https://docs.juce.com/master/index.html) (For Audio Engine)
