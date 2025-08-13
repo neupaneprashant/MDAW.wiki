@@ -7,6 +7,7 @@
 # Frontend / Utils
 - [[Application|Application]]
 - [[FileTree|FileTree]]
+- [[MULOComponent|MULOComponent]]
 - [UILO](https://github.com/hday200202/UILO/wiki) (UI)
 
 # Third-Party
