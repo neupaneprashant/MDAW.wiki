@@ -18,6 +18,7 @@
 - [[FileBrowser|FileBrowser]]
 - [[FXRack|FXRack]]
 - [[KBShortcuts|KBShortcuts]]
+- [[Marketplace|Marketplace]]
 
 # Third-Party
 * [JUCE 8.0.8](https://docs.juce.com/master/index.html) (For Audio Engine)
