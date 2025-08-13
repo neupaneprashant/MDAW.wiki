@@ -15,6 +15,7 @@
 
 # Base MULOComponents
 - [[AppControls|AppControls]]
+- [[FileBrowser|FileBrowser]]
 
 # Third-Party
 * [JUCE 8.0.8](https://docs.juce.com/master/index.html) (For Audio Engine)
