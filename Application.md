@@ -259,6 +259,24 @@ These are the internal helper functions that implement the core logic of the `Ap
     * Calls `cleanup()` to reset UI state.
     * Calls `initUI()` and `loadComponents()` to rebuild the interface from scratch.
 
+#### `template<typename T> void writeConfig(const std::string& key, const T& value);`
+
+* **Description:** Writes a key-value pair to the application's configuration. The value is stored in a JSON object, and the configuration file is immediately saved to disk. This is a templated function, allowing it to handle various data types such as `int`, `double`, `bool`, and `std::string` automatically.
+* **Parameters:**
+    * `key`: A `std::string` representing the unique key for the configuration setting.
+    * `value`: The value of type `T` to be written.
+
+---
+
+#### `template<typename T> T readConfig(const std::string& key, const T& defaultValue = T{}) const;`
+
+* **Description:** Reads a value from the application's configuration based on a given key. The function returns the stored value if the key exists and the value can be successfully cast to the specified type `T`. If the key does not exist or the value cannot be read, it returns a default value. This is a templated function that works with a variety of data types.
+* **Parameters:**
+    * `key`: A `std::string` representing the unique key for the configuration setting.
+    * `defaultValue`: An optional parameter of type `T` to return if the key is not found or the value cannot be read. It defaults to a value-initialized `T` (e.g., `0` for numbers, `false` for booleans, `""` for strings).
+* **Returns:** The stored value if found, otherwise `defaultValue`.
+* **Exceptions:** Catches any exceptions that occur during type conversion to ensure safe operation.
+
 ---
 
 ## Private Members
