@@ -2,7 +2,9 @@
 - [[Engine|Engine]]
 - [[Composition|Composition]]
 - [[Track|Track]]
+- [[MIDITrack|MIDITrack]]
 - [[AudioClip|AudioClip]]
+- [[MIDIClip|MIDIClip]]
 - [[Effect|Effect]]
 - [[VSTs|VSTs]]
 
